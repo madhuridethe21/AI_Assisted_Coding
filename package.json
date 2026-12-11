@@ -1,0 +1,24 @@
+{
+  "name": "express-sqlite-user-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "An Express REST API with JWT authentication and SQLite user storage.",
+  "main": "demo.js",
+  "scripts": {
+    "start": "node demo.js",
+    "test": "node --test demo.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "better-sqlite3": "^12.2.0",
+    "dotenv": "^16.6.1",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2"
+  },
+  "devDependencies": {
+    "supertest": "^7.1.3"
+  }
+}
